@@ -1,1 +1,1 @@
-![banks_frontier_graph](/Users/evanfonseka/Desktop/stonks/frontier_graph.png)
+![](/Users/evanfonseka/Desktop/stonks/frontier_graph.png)
